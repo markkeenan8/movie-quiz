@@ -1,6 +1,6 @@
 # Reel Recall
 
-A daily movie quiz about Hollywood classics and modern films. Everyone gets the same seven questions each UK day. Answers score 1×, 2×, or 3× by a fixed rarity tier. Practice rounds and the journal save in the browser.
+A daily movie quiz about Hollywood classics and modern films. The 700-entry pool has 100 base prompts and 600 alternate-answer variants. Everyone gets the same seven questions each UK day. Answers score 1×, 2×, or 3× by a fixed rarity tier. Practice rounds and the journal save in the browser.
 
 ## Run locally
 
