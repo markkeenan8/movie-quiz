@@ -10,13 +10,13 @@ if(localStorage.getItem(resetMarker)!=='done'){
   ['reelRecall','reelTimer','reelLarge'].forEach(key=>localStorage.removeItem(key));
   localStorage.setItem(resetMarker,'done');
 }
-if(localStorage.reelRecallBankVersion!=='700-distinct'){
+if(localStorage.reelRecallBankVersion!=='movies-curated-bank-v2'){
   try{
     const saved=JSON.parse(localStorage.reelRecall||'{}');
     if(saved.game&&saved.game.results?.length<7)delete saved.game;
     localStorage.reelRecall=JSON.stringify(saved);
   }catch{}
-  localStorage.reelRecallBankVersion='700-distinct';
+  localStorage.reelRecallBankVersion='movies-curated-bank-v2';
 }
 const bank=[
   ["Awards season", "Name a film that won the Academy Award for Best Picture before 1970.", "Casablanca|The Godfather|Gone with the Wind", "All About Eve|Ben-Hur|Lawrence of Arabia", "Wings|The Lost Weekend|Marty|The Apartment"],
